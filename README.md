@@ -1,3 +1,5 @@
+![ESP32 BLE Presence Tracking — BLE devices, ESP32 nodes, MQTT, dashboard](assets/banner.svg)
+
 # ESP32 BLE Presence Tracking
 
 Bluetooth/BLE room presence tracking project using ESP32 nodes, MQTT, Docker, Mosquitto, Node-RED, and optional ESPresense Companion.
